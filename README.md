@@ -65,11 +65,12 @@ Here are some of the main results:
 
 ### Dashboard
 
-[Sales dashboard](SQL_Sales_Performance_Analysis/image.png)
+![Sales Dashboard Preview](image.png)
 
-[View the dashboard online](https://martabelmonteandres-bit.github.io/sql-sales-performance-analysis/)
+[**Explore the Interactive Dashboard →**](https://martabelmonteandres-bit.github.io/sql-sales-performance-analysis/)
 
 More results and explanations are available in [insights_and_conclusions.md](insights_and_conclusions.md).
+
 
 ## 6. Conclusions
 
