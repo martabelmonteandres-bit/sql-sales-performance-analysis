@@ -48,13 +48,13 @@ The analysis included:
 
 Here are some of the main results:
 
-| Indicator | Result |
-|---|---:|
-| Total sales | 1,265,793.04 |
-| Total orders | 830 |
-| Average order value | 1,525.05 |
-| Customers in the database | 93 |
-| Average time until shipping | 8.49 days |
+| **Indicator**               | **Result**   |
+| --------------------------- | ------------ |
+| Total sales                 | 1,265,793.04 |
+| Total orders                | 830          |
+| Average order value         | 1,525.05     |
+| Customers in the database   | 93           |
+| Average time until shipping | 8.49 days    |
 
 **Other findings:**
 
@@ -63,14 +63,13 @@ Here are some of the main results:
 - QUICK-Stop was the top customer by sales.
 - Federal Shipping had the shortest average time until shipping.
 
-### How can I view these results?
+### Explore the results
 
 ![Sales Dashboard Preview](image.png)
 
-[**Explore the Interactive Dashboard →**](https://martabelmonteandres-bit.github.io/sql-sales-performance-analysis/)
+[**Explore the Interactive Sales Dashboard →**](https://martabelmonteandres-bit.github.io/sql-sales-performance-analysis/)
 
-More results and explanations are available in [insights_and_conclusions.md](insights_and_conclusions.md).
-
+Discover more findings and business insights in the [Insights & Conclusions](insights_and_conclusions.md)
 
 ## 6. Conclusions
 
