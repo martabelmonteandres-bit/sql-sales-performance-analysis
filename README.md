@@ -1,7 +1,5 @@
 # SQL Sales Performance Analysis
 
-### Exploring sales, products, customers and shipping with SQL
-
 **Personal Data Analyst Portfolio Project · Sales Analysis · 2016–2018**
 
 ## 1. Introduction
