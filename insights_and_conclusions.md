@@ -1,6 +1,6 @@
 # Sales Analysis -- Insights & Conclusions
 
-A short summary of the main results from the SQL analysis.
+A short summary of the main results from the SQL analysis:
 
 ## 1. Sales overview
 
