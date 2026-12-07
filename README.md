@@ -97,8 +97,7 @@ SQL_Sales_Performance_Analysis/
 ├── README.md
 ├── insights_and_conclusions.md
 ├── index.html
-├── images/
-│   └── dashboard.png
+├── image.png
 ├── data/
 │   ├── northwind.duckdb
 │   └── northwind.sqlite
