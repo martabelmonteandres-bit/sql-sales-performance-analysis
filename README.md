@@ -63,7 +63,7 @@ Here are some of the main results:
 - QUICK-Stop was the top customer by sales.
 - Federal Shipping had the shortest average time until shipping.
 
-### Dashboard
+### How can I view these results?
 
 ![Sales Dashboard Preview](image.png)
 
