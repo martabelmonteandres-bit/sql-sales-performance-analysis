@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SQL Sales Performance Analysis – Dashboard</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1c2430;--muted:#5d6b7c;--line:#e3e7ec;--accent:#2f6fed;--accent2:#12a594;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161c;--card:#1b212a;--text:#e8ecf1;--muted:#9aa7b6;--line:#2b3440;--accent:#6b9bff;--accent2:#3cc9b8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12161c;--card:#1b212a;--text:#e8ecf1;--muted:#9aa7b6;--line:#2b3440;--accent:#6b9bff;--accent2:#3cc9b8;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 40px}
+h1{font-size:1.6rem;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 24px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.kpi b{display:block;font-size:1.5rem}
+.kpi span,.note{color:var(--muted);font-size:.875rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+h2{font-size:1rem;margin:0 0 12px}
+.row{display:grid;grid-template-columns:130px 1fr 80px;align-items:center;gap:8px;margin:8px 0;font-size:.9rem}
+.bar{background:var(--line);border-radius:6px;height:14px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:6px}
+.alt .bar i{background:var(--accent2)}
+.row em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+ul{margin:0;padding-left:18px}
+li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>SQL Sales Performance Analysis</h1>
+<p class="sub">Northwind sample database · 2016 – May 2018 · SQL, DuckDB, DBeaver</p>
+
+<section class="kpis">
+<div class="card kpi"><span>Total sales</span><b>1,265,793</b></div>
+<div class="card kpi"><span>Total orders</span><b>830</b></div>
+<div class="card kpi"><span>Average order value</span><b>1,525.05</b></div>
+<div class="card kpi"><span>Customers</span><b>93</b></div>
+<div class="card kpi"><span>Avg. time to ship</span><b>8.49 days</b></div>
+</section>
+
+<section class="grid">
+<div class="card">
+<h2>Orders per year</h2>
+<div class="row"><span>2016</span><div class="bar"><i style="width:37%"></i></div><em>152</em></div>
+<div class="row"><span>2017</span><div class="bar"><i style="width:100%"></i></div><em>408</em></div>
+<div class="row"><span>2018</span><div class="bar"><i style="width:66%"></i></div><em>270</em></div>
+<p class="note">The data ends in May 2018, so 2018 is not a full year.</p>
+</div>
+
+<div class="card alt">
+<h2>Average days from order to shipping</h2>
+<div class="row"><span>Federal Shipping</span><div class="bar"><i style="width:81%"></i></div><em>7.47</em></div>
+<div class="row"><span>Speedy Express</span><div class="bar"><i style="width:93%"></i></div><em>8.57</em></div>
+<div class="row"><span>United Package</span><div class="bar"><i style="width:100%"></i></div><em>9.23</em></div>
+<p class="note">Measured until the shipping date, not until delivery.</p>
+</div>
+
+<div class="card">
+<h2>Top 3 customers by sales</h2>
+<div class="row"><span>QUICK-Stop</span><div class="bar"><i style="width:100%"></i></div><em>110,277</em></div>
+<div class="row"><span>Ernst Handel</span><div class="bar"><i style="width:95%"></i></div><em>104,875</em></div>
+<div class="row"><span>Save-a-lot Markets</span><div class="bar"><i style="width:95%"></i></div><em>104,362</em></div>
+</div>
+
+<div class="card">
+<h2>Main findings</h2>
+<ul>
+<li>Top product by sales: Côte de Blaye (141,396.73)</li>
+<li>Top product by quantity: Camembert Pierrot (1,577 units)</li>
+<li>Top category by sales: Beverages (267,868.18)</li>
+<li>Best month: April 2018 (123,798.68)</li>
+</ul>
+</div>
+</section>
+</main>
+</body>
+</html>
