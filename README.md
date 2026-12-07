@@ -65,7 +65,7 @@ Here are some of the main results:
 
 ### Dashboard
 
-![Sales dashboard](images/dashboard.png)
+[Sales dashboard](SQL_Sales_Performance_Analysis/image.png)
 
 [View the dashboard online](https://martabelmonteandres-bit.github.io/sql-sales-performance-analysis/)
 
