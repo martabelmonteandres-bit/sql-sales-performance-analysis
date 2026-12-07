@@ -1,6 +1,6 @@
 # SQL Sales Performance Analysis
 
-**Personal Data Analyst Portfolio Project · Sales Analysis · 2016–2018**
+**Personal Data Analyst Portfolio Project · Northwind Sales Analysis · 2016–May 2018**
 
 ## 1. Introduction
 
@@ -63,6 +63,12 @@ Here are some of the main results:
 - QUICK-Stop was the top customer by sales.
 - Federal Shipping had the shortest average time until shipping.
 
+### Dashboard
+
+![Sales dashboard](images/dashboard.png)
+
+[View the dashboard online](https://martabelmonteandres-bit.github.io/sql-sales-performance-analysis/)
+
 More results and explanations are available in [insights_and_conclusions.md](insights_and_conclusions.md).
 
 ## 6. Conclusions
@@ -79,6 +85,7 @@ These results can help a business review its sales and shipping activity and dec
 - **DuckDB:** to store and query the database.
 - **DBeaver Community Edition:** to connect to the database and write SQL queries.
 - **GitHub:** to store and share the project.
+- **GitHub Pages:** to publish the dashboard online.
 
 ## 8. Project structure
 
@@ -89,6 +96,9 @@ SQL_Sales_Performance_Analysis/
 │
 ├── README.md
 ├── insights_and_conclusions.md
+├── index.html
+├── images/
+│   └── dashboard.png
 ├── data/
 │   ├── northwind.duckdb
 │   └── northwind.sqlite
